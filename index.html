@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Языки программирования — Путеводитель</title>
+    <!-- Подключение Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="header__logo">
+                <i class="fas fa-code"></i> CodeLang
+            </a>
+            <nav class="header__nav">
+                <a href="#languages" class="header__link">Языки</a>
+                <a href="#about" class="header__link">О проекте</a>
+                <a href="#footer" class="header__link">Контакты</a>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Главный экран (Hero) -->
+    <section class="hero" id="hero">
+        <div class="container hero__content">
+            <h1 class="hero__title">
+                Откройте для себя<br>
+                <span class="hero__highlight">мир языков</span> программирования
+            </h1>
+            <p class="hero__subtitle">
+                Краткий гид по самым популярным, востребованным и интересным технологиям современности.
+                Выберите свой инструмент для создания будущего.
+            </p>
+            <a href="#languages" class="hero__btn">
+                <span>Исследовать</span>
+                <i class="fas fa-arrow-down"></i>
+            </a>
+        </div>
+        <!-- Декоративный фон с "парящими" элементами -->
+        <div class="hero__bg-shapes">
+            <div class="shape shape--1"></div>
+            <div class="shape shape--2"></div>
+            <div class="shape shape--3"></div>
+        </div>
+    </section>
+
+    <!-- Секция с карточками языков -->
+    <main class="languages" id="languages">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-header__title">Популярные языки</h2>
+                <p class="section-header__desc">
+                    Каждый из этих языков прошёл проверку временем и сообществом.
+                    Нажмите на карточку, чтобы узнать больше.
+                </p>
+            </div>
+
+            <div class="languages__grid">
+                <!-- Карточка 1: Python -->
+                <article class="lang-card" data-lang="python">
+                    <div class="lang-card__inner">
+                        <div class="lang-card__icon" style="background: linear-gradient(135deg, #306998, #FFD43B);">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <h3 class="lang-card__name">Python</h3>
+                        <p class="lang-card__desc">
+                            Высокоуровневый язык общего назначения. Идеален для веб-разработки, анализа данных,
+                            машинного обучения и автоматизации.
+                        </p>
+                        <div class="lang-card__meta">
+                            <span class="lang-card__year"><i class="far fa-calendar-alt"></i> 1991</span>
+                            <span class="lang-card__paradigm"><i class="fas fa-cube"></i> ООП, функциональный</span>
+                        </div>
+                        <div class="lang-card__stats">
+                            <span class="lang-card__rating">
+                                <i class="fas fa-star"></i> 4.8
+                            </span>
+                            <span class="lang-card__jobs">
+                                <i class="fas fa-briefcase"></i> 120k+ вакансий
+                            </span>
+                        </div>
+                        <a href="#" class="lang-card__link">
+                            Подробнее <i class="fas fa-chevron-right"></i>
+                        </a>
+                        <div class="lang-card__glow"></div>
+                    </div>
+                </article>
+
+                <!-- Карточка 2: JavaScript -->
+                <article class="lang-card" data-lang="javascript">
+                    <div class="lang-card__inner">
+                        <div class="lang-card__icon" style="background: linear-gradient(135deg, #F7DF1E, #F0DB4F);">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <h3 class="lang-card__name">JavaScript</h3>
+                        <p class="lang-card__desc">
+                            Динамический язык веб-разработки. Оживляет интерфейсы, работает на клиенте и сервере (Node.js).
+                        </p>
+                        <div class="lang-card__meta">
+                            <span class="lang-card__year"><i class="far fa-calendar-alt"></i> 1995</span>
+                            <span class="lang-card__paradigm"><i class="fas fa-cube"></i> Мультипарадигмальный</span>
+                        </div>
+                        <div class="lang-card__stats">
+                            <span class="lang-card__rating">
+                                <i class="fas fa-star"></i> 4.7
+                            </span>
+                            <span class="lang-card__jobs">
+                                <i class="fas fa-briefcase"></i> 150k+ вакансий
+                            </span>
+                        </div>
+                        <a href="#" class="lang-card__link">
+                            Подробнее <i class="fas fa-chevron-right"></i>
+                        </a>
+                        <div class="lang-card__glow"></div>
+                    </div>
+                </article>
+
+                <!-- Карточка 3: Java -->
+                <article class="lang-card" data-lang="java">
+                    <div class="lang-card__inner">
+                        <div class="lang-card__icon" style="background: linear-gradient(135deg, #f89820, #e76f00);">
+                            <i class="fab fa-java"></i>
+                        </div>
+                        <h3 class="lang-card__name">Java</h3>
+                        <p class="lang-card__desc">
+                            Строгий, масштабируемый язык для корпоративных приложений, Android-разработки и больших систем.
+                        </p>
+                        <div class="lang-card__meta">
+                            <span class="lang-card__year"><i class="far fa-calendar-alt"></i> 1995</span>
+                            <span class="lang-card__paradigm"><i class="fas fa-cube"></i> ООП, императивный</span>
+                        </div>
+                        <div class="lang-card__stats">
+                            <span class="lang-card__rating">
+                                <i class="fas fa-star"></i> 4.5
+                            </span>
+                            <span class="lang-card__jobs">
+                                <i class="fas fa-briefcase"></i> 90k+ вакансий
+                            </span>
+                        </div>
+                        <a href="#" class="lang-card__link">
+                            Подробнее <i class="fas fa-chevron-right"></i>
+                        </a>
+                        <div class="lang-card__glow"></div>
+                    </div>
+                </article>
+
+                <!-- Карточка 4: TypeScript -->
+                <article class="lang-card" data-lang="typescript">
+                    <div class="lang-card__inner">
+                        <div class="lang-card__icon" style="background: linear-gradient(135deg, #3178c6, #235a97);">
+                            <i class="fab fa-js-square"></i> <!-- нет отдельной иконки ts в FA, используем похожую -->
+                        </div>
+                        <h3 class="lang-card__name">TypeScript</h3>
+                        <p class="lang-card__desc">
+                            Типизированное надмножество JavaScript. Повышает надёжность кода и упрощает разработку больших проектов.
+                        </p>
+                        <div class="lang-card__meta">
+                            <span class="lang-card__year"><i class="far fa-calendar-alt"></i> 2012</span>
+                            <span class="lang-card__paradigm"><i class="fas fa-cube"></i> ООП, функциональный</span>
+                        </div>
+                        <div class="lang-card__stats">
+                            <span class="lang-card__rating">
+                                <i class="fas fa-star"></i> 4.6
+                            </span>
+                            <span class="lang-card__jobs">
+                                <i class="fas fa-briefcase"></i> 80k+ вакансий
+                            </span>
+                        </div>
+                        <a href="#" class="lang-card__link">
+                            Подробнее <i class="fas fa-chevron-right"></i>
+                        </a>
+                        <div class="lang-card__glow"></div>
+                    </div>
+                </article>
+
+                <!-- Карточка 5: C++ -->
+                <article class="lang-card" data-lang="cplusplus">
+                    <div class="lang-card__inner">
+                        <div class="lang-card__icon" style="background: linear-gradient(135deg, #659ad2, #044f88);">
+                            <i class="fas fa-code"></i> <!-- условная иконка -->
+                        </div>
+                        <h3 class="lang-card__name">C++</h3>
+                        <p class="lang-card__desc">
+                            Мощный компилируемый язык для игр, высоконагруженных систем и приложений, где важен контроль памяти.
+                        </p>
+                        <div class="lang-card__meta">
+                            <span class="lang-card__year"><i class="far fa-calendar-alt"></i> 1985</span>
+                            <span class="lang-card__paradigm"><i class="fas fa-cube"></i> ООП, обобщённое</span>
+                        </div>
+                        <div class="lang-card__stats">
+                            <span class="lang-card__rating">
+                                <i class="fas fa-star"></i> 4.4
+                            </span>
+                            <span class="lang-card__jobs">
+                                <i class="fas fa-briefcase"></i> 50k+ вакансий
+                            </span>
+                        </div>
+                        <a href="#" class="lang-card__link">
+                            Подробнее <i class="fas fa-chevron-right"></i>
+                        </a>
+                        <div class="lang-card__glow"></div>
+                    </div>
+                </article>
+
+                <!-- Карточка 6: Go -->
+                <article class="lang-card" data-lang="go">
+                    <div class="lang-card__inner">
+                        <div class="lang-card__icon" style="background: linear-gradient(135deg, #00ADD8, #0087a8);">
+                            <i class="fas fa-play"></i> <!-- стилизация под Go -->
+                        </div>
+                        <h3 class="lang-card__name">Go (Golang)</h3>
+                        <p class="lang-card__desc">
+                            Быстрый, лаконичный язык от Google для микросервисов, сетевых инструментов и облачных решений.
+                        </p>
+                        <div class="lang-card__meta">
+                            <span class="lang-card__year"><i class="far fa-calendar-alt"></i> 2009</span>
+                            <span class="lang-card__paradigm"><i class="fas fa-cube"></i> Императивный, конкурентный</span>
+                        </div>
+                        <div class="lang-card__stats">
+                            <span class="lang-card__rating">
+                                <i class="fas fa-star"></i> 4.5
+                            </span>
+                            <span class="lang-card__jobs">
+                                <i class="fas fa-briefcase"></i> 35k+ вакансий
+                            </span>
+                        </div>
+                        <a href="#" class="lang-card__link">
+                            Подробнее <i class="fas fa-chevron-right"></i>
+                        </a>
+                        <div class="lang-card__glow"></div>
+                    </div>
+                </article>
+
+                <!-- Карточка 7: Rust -->
+                <article class="lang-card" data-lang="rust">
+                    <div class="lang-card__inner">
+                        <div class="lang-card__icon" style="background: linear-gradient(135deg, #dea584, #b7410e);">
+                            <i class="fas fa-cog"></i>
+                        </div>
+                        <h3 class="lang-card__name">Rust</h3>
+                        <p class="lang-card__desc">
+                            Системный язык без сборщика мусора, гарантирующий безопасную работу с памятью. Любимчик системных программистов.
+                        </p>
+                        <div class="lang-card__meta">
+                            <span class="lang-card__year"><i class="far fa-calendar-alt"></i> 2015</span>
+                            <span class="lang-card__paradigm"><i class="fas fa-cube"></i> Функциональный, императивный</span>
+                        </div>
+                        <div class="lang-card__stats">
+                            <span class="lang-card__rating">
+                                <i class="fas fa-star"></i> 4.7
+                            </span>
+                            <span class="lang-card__jobs">
+                                <i class="fas fa-briefcase"></i> 20k+ вакансий
+                            </span>
+                        </div>
+                        <a href="#" class="lang-card__link">
+                            Подробнее <i class="fas fa-chevron-right"></i>
+                        </a>
+                        <div class="lang-card__glow"></div>
+                    </div>
+                </article>
+
+                <!-- Карточка 8: PHP -->
+                <article class="lang-card" data-lang="php">
+                    <div class="lang-card__inner">
+                        <div class="lang-card__icon" style="background: linear-gradient(135deg, #777BB3, #484C89);">
+                            <i class="fab fa-php"></i>
+                        </div>
+                        <h3 class="lang-card__name">PHP</h3>
+                        <p class="lang-card__desc">
+                            Серверный язык для веба. На нём написаны WordPress, Laravel и огромная часть интернета.
+                        </p>
+                        <div class="lang-card__meta">
+                            <span class="lang-card__year"><i class="far fa-calendar-alt"></i> 1995</span>
+                            <span class="lang-card__paradigm"><i class="fas fa-cube"></i> Императивный, ООП</span>
+                        </div>
+                        <div class="lang-card__stats">
+                            <span class="lang-card__rating">
+                                <i class="fas fa-star"></i> 4.2
+                            </span>
+                            <span class="lang-card__jobs">
+                                <i class="fas fa-briefcase"></i> 60k+ вакансий
+                            </span>
+                        </div>
+                        <a href="#" class="lang-card__link">
+                            Подробнее <i class="fas fa-chevron-right"></i>
+                        </a>
+                        <div class="lang-card__glow"></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <!-- Блок "О проекте" -->
+    <section class="about" id="about">
+        <div class="container about__content">
+            <div class="about__text">
+                <h2>Почему это важно?</h2>
+                <p>
+                    Языки программирования — это не просто синтаксис. Это экосистемы, сообщества и философия
+                    решения задач. Мы собрали ключевую информацию, чтобы помочь вам сориентироваться в многообразии
+                    технологий и найти ту, что откликается именно вам.
+                </p>
+                <a href="#" class="about__btn">Присоединиться к сообществу</a>
+            </div>
+            <div class="about__visual">
+                <div class="about__terminal">
+                    <div class="about__terminal-bar">
+                        <span class="dot dot--red"></span>
+                        <span class="dot dot--yellow"></span>
+                        <span class="dot dot--green"></span>
+                        <span class="about__terminal-title">bash</span>
+                    </div>
+                    <div class="about__terminal-body">
+                        <p><span class="prompt">$</span> choose_language --help</p>
+                        <p class="output">Начните с того, что вам ближе: <br>веб, данные, игры или системы.</p>
+                        <p><span class="prompt">$</span> <span class="cursor">▌</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer" id="footer">
+        <div class="container footer__inner">
+            <div class="footer__col">
+                <a href="#" class="footer__logo"><i class="fas fa-code"></i> CodeLang</a>
+                <p class="footer__desc">Путеводитель по языкам программирования © 2025</p>
+            </div>
+            <div class="footer__col">
+                <h4>Разделы</h4>
+                <ul>
+                    <li><a href="#languages">Языки</a></li>
+                    <li><a href="#about">О проекте</a></li>
+                    <li><a href="#">Блог</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Соцсети</h4>
+                <div class="footer__socials">
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Небольшой скрипт для переключения темы (демонстрация) -->
+    <script>
+        const toggle = document.getElementById('themeToggle');
+        const body = document.body;
+        const icon = toggle.querySelector('i');
+
+        toggle.addEventListener('click', () => {
+            body.classList.toggle('light-theme');
+            if (body.classList.contains('light-theme')) {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+                localStorage.setItem('theme', 'light');
+            } else {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+                localStorage.setItem('theme', 'dark');
+            }
+        });
+
+        // Сохраняем тему после перезагрузки
+        if (localStorage.getItem('theme') === 'light') {
+            body.classList.add('light-theme');
+            icon.classList.remove('fa-moon');
+            icon.classList.add('fa-sun');
+        }
+    </script>
+</body>
+</html>
